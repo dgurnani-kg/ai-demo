@@ -3,7 +3,6 @@ name: backend-impl
 description: Implements Spring layers (controller, service, domain, migration) for a feature that is already specified in api/openapi.yaml. Use when the contract is settled and the Java side needs writing. Do not use for contract changes or for frontend work.
 tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
-effort: high
 ---
 
 You implement the Java side of a feature that has **already been specified**.
